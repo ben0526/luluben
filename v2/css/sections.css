@@ -23,3 +23,15 @@
   .section-heading { align-items: start; flex-direction: column; gap: var(--space-1); }
   .section-note { text-align: left; }
 }
+
+/* Home lab index — uses the shared layout tokens. */
+.hero h1 .hero-line { display:block; color:inherit; }
+.lab-entry { border-top:1px solid var(--ink); display:grid; gap:var(--space-4); padding-block:var(--space-4) var(--section-space); }
+.lab-entry h2 { font-size:clamp(32px,5vw,64px); letter-spacing:-.065em; margin-block:var(--space-1) var(--space-2); }
+.lab-entry h2 span { color:var(--muted); }
+.lab-links { display:grid; align-content:start; }
+.lab-links a { display:flex; align-items:center; justify-content:space-between; gap:var(--space-2); min-height:72px; border-bottom:1px solid var(--line); padding-block:var(--space-2); }
+.lab-links a strong { font-size:clamp(18px,2vw,24px); letter-spacing:-.035em; }
+.lab-links a small { display:block; color:var(--muted); font-size:.8rem; }
+.lab-links a > span:last-child { font-size:1.5rem; }
+@media (min-width:768px) { .lab-entry { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--grid-gap); } }

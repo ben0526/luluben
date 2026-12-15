@@ -7,3 +7,10 @@
   html { scroll-behavior: auto; }
   *,*::before,*::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .project-link .project-cover > :is(.mock-browser,.phone-pair,.cover-type,.cover-orbit,.project-image) { transition:scale 420ms var(--ease); }
+  .project-link:hover .project-cover > :is(.mock-browser,.phone-pair,.cover-type,.cover-orbit,.project-image) { scale:1.035; }
+  .lab-links a > span:last-child { transition:transform var(--duration) var(--ease); }
+  .lab-links a:hover > span:last-child { transform:translate(3px,-3px); }
+}

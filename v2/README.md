@@ -1,7 +1,7 @@
-# LULUBEN 2.0 — Foundation 0.1
-Independent static preview. No legacy CSS or JS, CDN, npm dependencies or build step.
-Open /v2/ in the existing local server. Relative paths support subdirectory hosting.
-CSS order: tokens → base → layout → components → sections → animations.
-Theme uses a separate localStorage key. Layout uses 4/8/12 grid tracks.
-Four CSS-only cover studies are placeholders, not actual projects. No contact form, project detail links or GSAP yet.
+# LULUBEN 2.0 — Home Motion 0.1
+Independent static portfolio. Open `/v2/` via the local HTTP server.
+Shared design tokens, project data, project viewer and native motion helpers.
+`js/home.js` enhances the home page; animations are optional and never hide content when unavailable.
+`lab/` and `lab/motion/` are accessible through the home page.
+Four sample projects are placeholders, not actual portfolio work. No live contact form or GSAP integration yet.
 Do not replace root index or publish main during this phase.
