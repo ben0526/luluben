@@ -1,0 +1,41 @@
+/* 04 — Reusable components */
+.eyebrow,.edition,.cover-index,.cover-label,.project-caption > span { font: 500 .72rem/1.5 var(--font-mono); letter-spacing: .06em; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #91b64e; margin-right: 7px; }
+.wordmark { font-size: clamp(26px,3vw,38px); font-weight: 800; letter-spacing: -.075em; line-height: 1; }
+.wordmark span,.section-heading h2 span,.info-grid h2 span { color: var(--muted); }
+.site-nav { display: flex; align-items: center; gap: clamp(14px,3vw,40px); font-size: .875rem; font-weight: 600; }
+.site-nav a,.footer-inner a { text-underline-offset: .3em; }
+.site-nav a:hover,.footer-inner a:hover { text-decoration: underline; }
+.theme-toggle { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; border-radius: 50%; padding: 10px; }
+.theme-toggle svg { width: 20px; height: 20px; }
+.sun,[data-theme="dark"] .moon { display: none; }
+[data-theme="dark"] .sun { display: block; }
+.circle-link { flex: 0 0 auto; display: grid; place-items: center; width: clamp(54px,7vw,90px); aspect-ratio: 1; background: var(--accent); color: var(--accent-ink); border-radius: 50%; }
+.circle-link svg { width: 35%; }
+.project-cover { aspect-ratio: 16/10; border-radius: var(--radius); position: relative; display: grid; place-items: center; overflow: hidden; color: #20231e; container-type: inline-size; }
+.sage { background: #c5cec0; }.sand { background: #dfc8b0; }.blue { background: #c3d1de; }.ink { background: #292e2b; color: #f4f5e9; }
+.cover-index,.cover-label { position: absolute; font-size: clamp(8px,2cqw,12px); }
+.cover-index { top: 5%; left: 5%; }.cover-label { right: 5%; bottom: 5%; }
+.project-caption { display: flex; justify-content: space-between; align-items: start; gap: var(--space-2); padding-top: var(--space-2); }
+.project-caption h3 { font-size: clamp(19px,2.1vw,29px); letter-spacing: -.035em; font-weight: 600; }
+.project-caption p { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.project-caption > span { color: var(--muted); }
+.tag-list { list-style: none; padding: 0; margin: var(--space-3) 0 0; display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.tag-list li { border: 1px solid var(--line); border-radius: 100px; padding: 6px 12px; font-size: .8rem; }
+/* CSS-only temporary cover studies */
+.mock-browser { width: 69%; aspect-ratio: 1.75; background: #f8f7f1; border-radius: 5px; box-shadow: 0 14px 30px #26312422; overflow: hidden; transform: rotate(-4deg); }
+.mock-bar { height: 12%; padding-inline: 4%; border-bottom: 1px solid #d2d4ca; color: #92998b; font-size: 2.5cqw; line-height: 1; }
+.mock-web { position: relative; height: 88%; padding: 8%; }
+.mock-web strong { position: relative; font-size: 7cqw; line-height: .9; letter-spacing: -.07em; z-index: 1; }
+.mock-web i { background: #b5c3aa; position: absolute; right: 6%; top: 15%; width: 37%; height: 65%; }
+.phone-pair { display: flex; align-items: center; justify-content: center; gap: 4%; width: 80%; transform: rotate(-7deg); }
+.mock-phone { width: 29%; aspect-ratio: .53; border: 3px solid #36332f; border-radius: 11%; background: #f5f0e6; padding: 8% 3% 3%; box-shadow: 5px 10px 20px #30251d25; }
+.mock-phone:nth-child(2) { transform: translateY(8%); background: #d5dfc4; }
+.mock-phone b { display: block; font-size: 3.5cqw; letter-spacing: -.065em; line-height: 1; }
+.mock-phone i { display: block; height: 44%; margin-top: 15%; background: #b2baab; border-radius: 5%; }
+.cover-type { font-size: 12cqw; font-weight: 800; line-height: .83; letter-spacing: -.09em; transform: rotate(-5deg); }
+.cover-type span { color: #657888; }
+.cover-orbit { width: 44%; aspect-ratio: 1; position: relative; display: grid; place-items: center; }
+.cover-orbit i { position: absolute; width: 100%; height: 65%; border: 1px solid #c7f36b; border-radius: 50%; }
+.cover-orbit i:nth-child(2) { transform: rotate(60deg); }.cover-orbit i:nth-child(3) { transform: rotate(120deg); }
+.cover-orbit b { font-size: 7cqw; letter-spacing: -.08em; background: #292e2b; z-index: 1; padding: 0 .1em; }

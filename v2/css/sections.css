@@ -1,0 +1,25 @@
+/* 05 — Page composition */
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: 82px; border-bottom: 1px solid var(--line); }
+.hero { padding-block: clamp(36px,5vw,72px) clamp(36px,5vw,72px); }
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.edition { color: var(--muted); white-space: nowrap; }
+.hero h1 { font-size: clamp(54px,9.6vw,144px); font-weight: 800; letter-spacing: -.085em; line-height: .88; margin: clamp(24px,3vw,42px) 0; }
+.hero h1 span { color: var(--muted); }
+.hero-bottom { display: flex; justify-content: space-between; align-items: end; gap: var(--space-2); }
+.hero-bottom p { font-size: clamp(14px,1.55vw,21px); line-height: 1.6; }
+.hero-bottom p span { color: var(--muted); font-size: .85em; }
+.work-section { border-top: 1px solid var(--ink); padding-top: var(--space-3); }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: var(--space-2); margin-bottom: var(--space-3); }
+.section-heading h2 { font-size: clamp(32px,5vw,64px); letter-spacing: -.065em; margin-top: var(--space-1); }
+.section-note { text-align: right; color: var(--muted); font: 500 .72rem/1.6 var(--font-mono); }
+.info-section { border-top: 1px solid var(--ink); margin-top: var(--section-space); padding-block: var(--space-4) var(--section-space); }
+.info-grid { margin-top: var(--space-4); align-items: end; }
+.info-grid h2 { font-size: clamp(48px,7vw,104px); line-height: .94; letter-spacing: -.075em; }
+.info-copy { max-width: 42ch; }.info-copy p:first-child { font-size: clamp(18px,2.1vw,26px); line-height: 1.5; }.info-copy p + p { margin-top: var(--space-2); }
+.footer-inner { border-top: 1px solid var(--line); padding-block: var(--space-3); display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 500 .7rem/1.5 var(--font-mono); }
+@media (max-width: 599px) {
+  .header-inner { min-height: 68px; }.edition { display: none; }
+  .hero h1 { font-size: clamp(42px,12.5vw,74px); }
+  .section-heading { align-items: start; flex-direction: column; gap: var(--space-1); }
+  .section-note { text-align: left; }
+}

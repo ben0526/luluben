@@ -1,0 +1,16 @@
+/* 02 — Baseline and accessibility */
+*,*::before,*::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font: 400 1rem/1.6 var(--font-sans); }
+h1,h2,h3,p { margin: 0; }
+h1,h2,h3 { line-height: 1.05; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+img,svg { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 5px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+.skip-link { position: absolute; left: 16px; top: 16px; z-index: 10; padding: 8px 16px; background: var(--ink); color: var(--canvas); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+section[id] { scroll-margin-top: 24px; }
+.muted { color: var(--muted); }

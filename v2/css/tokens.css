@@ -1,0 +1,24 @@
+/* 01 — Design tokens */
+:root {
+  color-scheme: light;
+  --canvas: #f5f4ef; --surface: #fff; --ink: #191919;
+  --muted: #62645e; --line: #c9cac1; --accent: #c7f36b;
+  --accent-ink: #19200e; --focus: #436300;
+  --font-sans: Arial, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 32px;
+  --space-6: 48px; --space-8: 64px; --space-12: 96px; --space-16: 128px;
+  --container-max: 1440px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --grid-gap: clamp(16px, 2.5vw, 40px);
+  --section-space: clamp(64px, 9vw, 128px);
+  --radius: 4px; --duration: 240ms; --ease: cubic-bezier(.2,.75,.25,1);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #191a18; --surface: #252723; --ink: #f5f4ef;
+  --muted: #b0b3a9; --line: #4c5048; --focus: #c7f36b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; --canvas: #191a18; --surface: #252723; --ink: #f5f4ef; --muted: #b0b3a9; --line: #4c5048; --focus: #c7f36b; }
+}

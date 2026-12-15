@@ -1,0 +1,9 @@
+/* 06 — Restrained interaction */
+@media (hover: hover) and (pointer: fine) {
+  .circle-link,.theme-toggle { transition: transform var(--duration) var(--ease), background-color var(--duration) var(--ease); }
+  .circle-link:hover { transform: translateY(3px); }.theme-toggle:hover { background: var(--surface); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,*::before,*::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

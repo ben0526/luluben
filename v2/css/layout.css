@@ -1,0 +1,13 @@
+/* 03 — Fluid container / responsive grid */
+.container { width: min(calc(100% - 2 * var(--gutter)), var(--container-max)); margin-inline: auto; }
+.project-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(36px,5vw,72px) var(--grid-gap); }
+.project-card { grid-column: span 4; min-width: 0; }
+.info-grid { display: grid; gap: var(--space-4); }
+@media (min-width: 600px) {
+  .project-grid { grid-template-columns: repeat(8,minmax(0,1fr)); }
+  .info-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: var(--grid-gap); }
+}
+@media (min-width: 1024px) {
+  .project-grid { grid-template-columns: repeat(12,minmax(0,1fr)); }
+  .project-card { grid-column: span 6; }
+}
