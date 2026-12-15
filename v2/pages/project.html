@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="LULUBEN project study."><link rel="icon" href="data:,"><title>Project — LULUBEN</title>
+<script src="../js/theme.js"></script>
+<link rel="stylesheet" href="../css/tokens.css"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/sections.css"><link rel="stylesheet" href="../css/animations.css"><link rel="stylesheet" href="../css/viewer.css">
+<script type="module" src="../js/viewer.js"></script>
+</head>
+<body><a class="skip-link" href="#main">跳至主要內容</a>
+<header class="container header-inner" id="top"><a href="../" class="wordmark">luluben<span>.</span></a><nav class="site-nav" aria-label="主要導覽"><a href="../#work">All work ↗</a><button class="theme-toggle" type="button" aria-label="切換深色模式" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="moon"><path d="M20.5 14.2A8.7 8.7 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+      </button></nav></header>
+<main class="container viewer-main" id="main">
+  <a class="viewer-back" href="../#work">← Selected work</a>
+  <p id="viewer-message" role="status">正在載入作品資料。請透過 HTTP 開啟本頁。</p>
+  <article id="project-detail" hidden>
+    <section class="viewer-intro" aria-labelledby="project-title"><p class="eyebrow" id="project-kicker"></p><h1 id="project-title"></h1><div class="viewer-meta"><p id="project-description"></p><p class="eyebrow viewer-label">LAYOUT STUDY / 示意作品</p></div></section>
+    <div class="viewer-cover" id="project-cover"></div>
+    <section class="viewer-section viewer-overview" aria-labelledby="overview-title"><div><p class="eyebrow">01 / OVERVIEW</p><h2 id="overview-title">The approach.</h2></div><div><p id="project-summary"></p><ul class="tag-list" id="project-tags" aria-label="設計領域"></ul></div></section>
+    <section class="viewer-section" aria-labelledby="preview-title" id="preview-section"><p class="eyebrow">02 / EXPERIENCE</p><div class="viewer-heading"><h2 id="preview-title">Live preview.</h2><p class="muted">獨立作品容器 / Responsive viewport</p></div>
+      <div id="viewer-unavailable" class="viewer-empty"><p>這是展示版型研究，尚未加入實際互動作品。</p></div>
+      <div id="viewer-demo" hidden><p class="muted">下方為獨立製作的測試頁，並非正式客戶作品。切換尺寸可檢查真實 iframe 內的響應式排版。</p><div class="viewer-controls"><div class="project-filter" role="group" aria-label="預覽尺寸"><button type="button" data-device="desktop" aria-pressed="true">Desktop</button><button type="button" data-device="tablet" aria-pressed="false">Tablet</button><button type="button" data-device="mobile" aria-pressed="false">Mobile</button></div><a id="viewer-external" target="_blank" rel="noopener noreferrer" class="viewer-back">Open demo ↗</a></div><div class="viewer-stage"><div class="viewer-device" id="viewer-device" data-device="desktop"><div class="viewer-chrome"><span class="viewer-dots" aria-hidden="true">● ● ●</span><span id="viewer-size" role="status"></span><button type="button" id="viewer-reload" aria-label="重新載入預覽">↻</button></div><iframe id="viewer-frame" title="獨立作品預覽" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div></div><p class="viewer-note muted">桌機依容器可用寬度縮放版面；平板與手機上限為 768px / 390px。較窄螢幕會依實際空間縮小。預覽不等於實體裝置模擬。</p></div>
+    </section>
+    <nav class="viewer-section viewer-next" aria-label="下一件作品"><div><p class="eyebrow">NEXT STUDY</p><a id="project-next"></a></div><a href="../#work" class="viewer-back">All work ↗</a></nav>
+  </article>
+</main><footer class="container footer-inner"><span>LULUBEN / PROJECT SYSTEM</span><a href="#top">Back to top ↑</a></footer></body></html>
