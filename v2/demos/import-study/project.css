@@ -1,0 +1,22 @@
+/* A project can define its own visual language without editing shared CSS. */
+.pi-page {
+  --pi-bg: #f4f3ed;
+  --pi-brand: #264f46;
+  --pi-focus: #264f46;
+  --pi-accent: #dfe9d8;
+  --pi-radius: .5rem;
+}
+.study-header { border-block-end: 1px solid var(--pi-line); padding-block: .85rem; }
+.study-header .pi-cluster { justify-content: space-between; }
+.study-brand { font-weight: 800; letter-spacing: -.045em; color: var(--pi-ink); }
+.study-nav { font-size: .875rem; }
+.study-nav a { text-decoration: none; padding-block: .55rem; }
+.study-nav a:hover { text-decoration: underline; }
+.study-hero { background: var(--pi-accent); }
+.study-hero .pi-stack { --pi-stack-gap: 1.25rem; }
+.study-figure { background: #294f46; color: #fff; inline-size: 100%; min-block-size: 12rem; aspect-ratio: 5/4; display: grid; place-items: center; border-radius: var(--pi-radius); padding: clamp(1rem, 4vw, 3rem); }
+.study-figure svg { inline-size: 100%; max-inline-size: 30rem; }
+.study-figure figcaption { font-size: .75rem; letter-spacing: .13em; }
+.study-index { font-variant-numeric: tabular-nums; font-size: 2.25rem; font-weight: 800; color: var(--pi-brand); line-height: 1; }
+.study-footer { border-block-start: 1px solid var(--pi-line); padding-block: 2rem; }
+.study-footer p { font-size: .875rem; }

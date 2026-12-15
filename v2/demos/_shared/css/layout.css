@@ -1,0 +1,12 @@
+.pi-container { inline-size: min(100% - 2 * var(--pi-gutter), var(--pi-content)); margin-inline: auto; min-inline-size: 0; }
+.pi-section { padding-block: var(--pi-section); }
+.pi-section--surface { background: var(--pi-surface); }
+.pi-stack { display: flex; flex-direction: column; gap: var(--pi-stack-gap, 1rem); min-inline-size: 0; }
+.pi-stack > * { min-inline-size: 0; }
+.pi-reading { max-inline-size: var(--pi-reading); }
+.pi-grid { display: grid; gap: var(--pi-gap); grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--pi-grid-min, 17rem)), 1fr)); }
+.pi-grid > *, .pi-split > * { min-inline-size: 0; }
+.pi-split { display: grid; gap: var(--pi-gap); align-items: center; }
+.pi-cluster { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
+.pi-section-head { display: grid; gap: .75rem; margin-block-end: clamp(1.5rem, 3.5vw, 3rem); }
+@media (min-width: 48rem) { .pi-split { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } }

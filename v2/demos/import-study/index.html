@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layout Study — Project Import System</title>
+  <link rel="stylesheet" href="../_shared/css/tokens.css">
+  <link rel="stylesheet" href="../_shared/css/base.css">
+  <link rel="stylesheet" href="../_shared/css/layout.css">
+  <link rel="stylesheet" href="../_shared/css/components.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body class="pi-page">
+  <a class="pi-skip" href="#main">跳至主要內容</a>
+  <header class="study-header">
+    <div class="pi-container pi-cluster">
+      <span class="study-brand">layout study.</span>
+      <nav class="pi-cluster study-nav" aria-label="頁內導覽"><a href="#features">內容</a><a href="#comparison">比較</a><a href="#faq">FAQ</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="pi-section study-hero">
+      <div class="pi-container pi-split">
+        <div class="pi-stack">
+          <p class="pi-eyebrow">Project import / 01</p>
+          <h1>讓內容，有呼吸的空間。</h1>
+          <p class="pi-reading pi-muted">以清晰的資訊層級、流體式容器與一致的元件，重新組織商業網頁的內容。這是一個獨立的版型研究，並非實際課程或商業活動。</p>
+          <div class="pi-cluster"><a class="pi-button" href="#features">探索版型 <span aria-hidden="true">↓</span></a><a class="pi-button pi-button--outline" href="#faq">查看 FAQ</a></div>
+        </div>
+        <figure class="study-figure">
+          <svg viewBox="0 0 360 260" role="img" aria-label="以圓形、矩形和網格構成的抽象版型圖">
+            <g stroke="#dfe9d8" fill="none" stroke-width="1"><path d="M20 20H340V240H20Z M20 75H340M20 130H340M20 185H340M100 20V240M180 20V240M260 20V240" opacity=".45"/><circle cx="180" cy="130" r="91"/><rect x="115" y="65" width="130" height="130" transform="rotate(45 180 130)"/></g>
+            <circle cx="180" cy="130" r="48" fill="#dfe9d8"/><circle cx="180" cy="130" r="13" fill="#294f46"/>
+          </svg>
+          <figcaption>STRUCTURE / SPACE / RHYTHM</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="pi-section" id="features">
+      <div class="pi-container">
+        <header class="pi-section-head"><p class="pi-eyebrow">01 / Structure</p><h2>資訊，井然有序。</h2><p class="pi-muted pi-reading">共用元件負責一致性，作品自己的視覺變數負責品牌個性。</p></header>
+        <div class="pi-grid">
+          <article class="pi-card pi-stack"><span class="study-index" aria-hidden="true">01</span><h3>流體容器</h3><p class="pi-muted">保留適當頁面邊距，內容不再依賴固定像素寬度。</p><span class="pi-label">Container</span></article>
+          <article class="pi-card pi-stack"><span class="study-index" aria-hidden="true">02</span><h3>視覺層級</h3><p class="pi-muted">讓標題、段落與行動按鈕各自擁有清楚的閱讀順序。</p><span class="pi-label">Typography</span></article>
+          <article class="pi-card pi-stack"><span class="study-index" aria-hidden="true">03</span><h3>響應式元件</h3><p class="pi-muted">以自適應網格與自然換行支援不同螢幕尺寸。</p><span class="pi-label">Responsive</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="pi-section pi-section--surface" id="comparison">
+      <div class="pi-container">
+        <header class="pi-section-head"><p class="pi-eyebrow">02 / Comparison</p><h2>複雜資訊，簡單閱讀。</h2><p class="pi-muted pi-reading">適合未來課程方案、費用與功能比較。窄螢幕可橫向捲動表格，不影響整頁寬度。</p></header>
+        <div class="pi-table-wrap" tabindex="0" role="region" aria-label="版型規則比較表，可橫向捲動">
+          <table class="pi-table"><caption>版型整理示意（非實際課程資訊）</caption><thead><tr><th scope="col">項目</th><th scope="col">常見舊版模式</th><th scope="col">新版規範</th></tr></thead><tbody><tr><th scope="row">內容寬度</th><td>固定寬度</td><td>流體寬度與上限</td></tr><tr><th scope="row">區塊間距</th><td>各自設定</td><td>統一響應式變數</td></tr><tr><th scope="row">視覺品牌</th><td>分散的顏色宣告</td><td>作品專屬 Tokens</td></tr></tbody></table>
+        </div>
+      </div>
+    </section>
+    <section class="pi-section" id="faq">
+      <div class="pi-container">
+        <header class="pi-section-head"><p class="pi-eyebrow">03 / FAQ</p><h2>互動不必複雜。</h2></header>
+        <div class="pi-faq"><details name="study-faq"><summary>每個作品都要使用相同配色嗎？</summary><p>不用。共用版型規範，品牌配色、主視覺、細節排版由個別作品決定。</p></details><details name="study-faq"><summary>可以直接把舊 ASPX 改為 HTML 嗎？</summary><p>需要先檢查伺服器端內容、控制項、資源與互動依賴，再做靜態化。</p></details><details name="study-faq"><summary>這個範例會連到報名系統嗎？</summary><p>不會。這是一個純靜態版型研究，沒有任何報名、付款或個人資料收集。</p></details></div>
+      </div>
+    </section>
+  </main>
+  <footer class="study-footer"><div class="pi-container pi-cluster"><p class="pi-muted">LULUBEN / Project Import System 0.1 · Layout study</p><a href="#main">回到內容頂端 ↑</a></div></footer>
+</body>
+</html>

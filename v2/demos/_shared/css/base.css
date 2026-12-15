@@ -1,0 +1,16 @@
+/* Load in a standalone demo only. No dependency on portfolio CSS. */
+.pi-page, .pi-page *, .pi-page *::before, .pi-page *::after { box-sizing: border-box; }
+body.pi-page { margin: 0; background: var(--pi-bg); color: var(--pi-ink); font: 400 var(--pi-body)/1.75 var(--pi-font); overflow-wrap: anywhere; }
+.pi-page :where(h1,h2,h3,p,figure) { margin: 0; }
+.pi-page :where(h1,h2,h3) { line-height: 1.25; letter-spacing: -.035em; font-weight: 750; }
+.pi-page h1 { font-size: var(--pi-h1); }
+.pi-page h2 { font-size: var(--pi-h2); }
+.pi-page h3 { font-size: var(--pi-h3); }
+.pi-page :where(img,svg,video) { display: block; max-inline-size: 100%; block-size: auto; }
+.pi-page a { color: var(--pi-brand); text-underline-offset: .2em; }
+.pi-page :where(button,input,select,textarea) { font: inherit; }
+.pi-page :where(a,button,summary,[tabindex]):focus-visible { outline: 3px solid var(--pi-focus); outline-offset: 4px; }
+.pi-page .pi-muted { color: var(--pi-muted); }
+.pi-page .pi-eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--pi-brand); }
+.pi-page .pi-skip { position: absolute; inset: 0 auto auto 1rem; z-index: 5; transform: translateY(-120%); background: var(--pi-surface); padding: .5rem 1rem; }
+.pi-page .pi-skip:focus { transform: translateY(0); }

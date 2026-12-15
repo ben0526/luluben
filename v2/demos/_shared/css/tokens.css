@@ -1,0 +1,23 @@
+/* Project Import System 0.1 — independent from the portfolio shell. */
+.pi-page {
+  --pi-bg: #f7f5f0;
+  --pi-surface: #fff;
+  --pi-ink: #222823;
+  --pi-muted: #535e55;
+  --pi-line: #ccd3c9;
+  --pi-brand: #315b49;
+  --pi-on-brand: #fff;
+  --pi-accent: #e2e9d9;
+  --pi-focus: #315b49;
+  --pi-font: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --pi-content: 75rem;
+  --pi-reading: 65ch;
+  --pi-gutter: clamp(1rem, 4vw, 3rem);
+  --pi-gap: clamp(1rem, 2.5vw, 2rem);
+  --pi-section: clamp(3.5rem, 7vw, 7rem);
+  --pi-radius: .75rem;
+  --pi-h1: clamp(2.25rem, 5vw, 4.5rem);
+  --pi-h2: clamp(1.75rem, 3vw, 2.75rem);
+  --pi-h3: clamp(1.125rem, 2vw, 1.5rem);
+  --pi-body: clamp(1rem, 1.1vw, 1.125rem);
+}
