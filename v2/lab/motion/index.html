@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,"><title>LULUBEN Lab — Motion 0.1</title>
+  <script src="../../js/theme.js"></script>
+  <link rel="stylesheet" href="../../css/tokens.css"><link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css"><link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/sections.css"><link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="motion.css"><script type="module" src="motion-lab.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header id="top" class="container header-inner">
+    <a class="wordmark" href="../">luluben<span>.lab</span></a>
+    <nav class="site-nav" aria-label="主要導覽"><a href="../">Lab</a><a href="../../">Work</a>
+      <button class="theme-toggle" type="button" aria-label="切換深色模式" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="moon"><path d="M20.5 14.2A8.7 8.7 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="hero motion-hero" aria-labelledby="hero-title">
+      <div class="hero-top"><p class="eyebrow"><span class="dot" aria-hidden="true"></span> INTERNAL STUDIES / 02</p><span class="edition">MOTION / V0.1</span></div>
+      <h1 id="hero-title">Movement<br>with meaning<span>.</span></h1>
+      <div class="hero-bottom"><p>Motion should guide, not distract.<br><span>用動態建立節奏，而不是堆疊特效。</span></p><a href="#reveal" class="circle-link" aria-label="前往動態實驗"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a></div>
+      <nav class="motion-jump" aria-label="動態實驗導覽"><a href="#reveal">01 Reveal</a><a href="#micro">02 Micro</a><a href="#story">03 Scroll story</a><a href="#scrub">04 Scrub</a></nav>
+    </section>
+    <section id="reveal" class="motion-section" aria-labelledby="reveal-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / EDITORIAL REVEAL</p><h2 id="reveal-title">Reveal<span>.</span></h2></div><p class="section-note">600ms / STAGGER 90ms<br>ONE-TIME ON ENTRY</p></div>
+      <div class="reveal-panel" data-reveal-group>
+        <p class="eyebrow" data-reveal>TYPE / SPACE / TIMING</p>
+        <p class="reveal-type"><span class="reveal-line"><span data-reveal>Less noise.</span></span><span class="reveal-line"><span data-reveal>More meaning<span class="muted">.</span></span></span></p>
+        <p data-reveal>文字逐行揭露，讓讀者自然聚焦於主要訊息。</p>
+        <button class="motion-btn" type="button" data-replay hidden>Replay ↻</button>
+      </div>
+    </section>
+    <section id="micro" class="motion-section" aria-labelledby="micro-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / MICRO-INTERACTION</p><h2 id="micro-title">The little things<span>.</span></h2></div><p class="section-note">240–300ms / HOVER + FOCUS<br>TOUCH ACTIVATION</p></div>
+      <button class="micro-card" type="button" aria-pressed="false" aria-label="切換作品封面微互動示意" data-micro>
+        <span class="micro-art" aria-hidden="true"><span class="micro-orbit"></span><span class="micro-orbit second"></span><span class="micro-orbit third"></span><span class="micro-word">FORM<span>.</span></span></span>
+        <span class="micro-caption"><span><strong>Form &amp; function.</strong><small>封面縮放、箭頭位移 / 點擊也可切換</small></span><span class="micro-arrow" aria-hidden="true">↗</span></span>
+      </button>
+    </section>
+    <section id="story" class="motion-section" aria-labelledby="story-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / SCROLL STORY</p><h2 id="story-title">A story in three acts<span>.</span></h2></div><p class="section-note">STICKY / RESPONSIVE<br>NO SCROLL HIJACK</p></div>
+      <div class="story-grid" data-story>
+        <div class="story-stage" data-stage="0" aria-hidden="true"><div class="story-top"><span>DESIGN STUDY / 01</span><span data-stage-number>01 — 03</span></div><div class="story-art"><div class="story-shape s1"></div><div class="story-shape s2"></div><div class="story-shape s3"></div><div class="story-word" data-stage-word>Structure.</div></div><div class="story-bottom"><span data-stage-label>01 / STRUCTURE</span><div class="story-track"><span data-story-progress></span></div></div></div>
+        <div class="story-steps">
+          <article class="story-step" data-step="0"><p class="eyebrow">01 / STRUCTURE</p><h3>Make space.</h3><p>先建立容器與網格，讓資訊擁有秩序。用留白分隔不同的資訊層級。</p></article>
+          <article class="story-step" data-step="1"><p class="eyebrow">02 / CONTRAST</p><h3>Find the focus.</h3><p>透過大小、色彩與節奏，建立清楚的視覺焦點。讓重要訊息首先被看見。</p></article>
+          <article class="story-step" data-step="2"><p class="eyebrow">03 / MOTION</p><h3>Give it rhythm.</h3><p>動態只在需要的地方出現，串起內容與敘事。讓作品本身成為主角。</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="scrub" class="motion-section" aria-labelledby="scrub-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / TIMELINE CONTROL</p><h2 id="scrub-title">In your hands<span>.</span></h2></div><p class="section-note">0 — 100% / MANUAL SCRUB</p></div>
+      <div class="scrub-panel"><div class="scrub-art" aria-hidden="true"><div class="scrub-object">L<span>.</span></div><span class="eyebrow">MOTION STUDY / 04</span></div><div class="scrub-controls" hidden><label for="progress">Timeline progress <output for="progress" id="progress-value">0%</output></label><input id="progress" type="range" min="0" max="100" value="0" step="1"><p class="muted">拖曳滑桿，直接控制位移、旋轉與縮放。</p></div></div>
+    </section>
+    <section class="motion-section motion-end"><p class="eyebrow">05 / PRINCIPLES</p><h2>Motion with restraint.</h2><p class="muted">不劫持捲動、不遮蔽內容，尊重系統減少動態設定。這些都是實驗效果，尚未套用到正式首頁。</p><a class="motion-btn" href="../">Back to Design System ↗</a></section>
+  </main>
+  <footer class="container footer-inner"><span>LULUBEN / MOTION LAB 0.1</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
