@@ -21,17 +21,6 @@
   document.querySelectorAll('[data-demo]').forEach(button => {
     button.addEventListener('click', () => { document.querySelector('#button-result').textContent = button.dataset.demo; });
   });
-  const filters = [...document.querySelectorAll('[data-filter]')];
-  const cards = [...document.querySelectorAll('[data-category]')];
-  filters.forEach(button => button.addEventListener('click', () => {
-    filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    let count = 0;
-    cards.forEach(card => {
-      card.hidden = button.dataset.filter !== 'all' && card.dataset.category !== button.dataset.filter;
-      if (!card.hidden) count++;
-    });
-    document.querySelector('#filter-result').textContent = `${count} 件封面示意`;
-  }));
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   document.querySelectorAll('[data-motion]').forEach(button => button.addEventListener('click', () => {
     const target = button.closest('.lab-motion-card').querySelector('.lab-motion-stage > *');
