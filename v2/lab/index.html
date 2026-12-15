@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>LULUBEN Lab — Design System 0.1</title>
+  <script src="../js/theme.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/sections.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="lab.css">
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header id="top" class="container header-inner">
+    <a class="wordmark" href="../">luluben<span>.lab</span></a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="../">Portfolio ↗</a>
+      <button class="theme-toggle" type="button" aria-label="切換深色模式" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="moon"><path d="M20.5 14.2A8.7 8.7 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section class="lab-hero" aria-labelledby="lab-title">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> INTERNAL STUDIES / 01</p>
+      <h1 id="lab-title">The design<br>of details<span>.</span></h1>
+      <div class="lab-intro"><p>一套規則，無限種設計。<br><span class="muted">A living system for type, space, colour and motion.</span></p><span class="lab-version">SYSTEM / V0.1</span></div>
+      <nav class="lab-jump" aria-label="實驗室區塊"><a href="#colour">01 Colour</a><a href="#type">02 Type</a><a href="#space">03 Space</a><a href="#grid">04 Grid</a><a href="#components">05 Components</a><a href="#motion">06 Motion</a></nav>
+    </section>
+    <section id="colour" class="lab-section" aria-labelledby="colour-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / FOUNDATIONS</p><h2 id="colour-title">Colour<span>.</span></h2></div><p class="section-note">LIVE DESIGN TOKENS<br>LIGHT / DARK</p></div>
+      <div class="lab-swatches">
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--canvas)"></div><strong>Canvas</strong><code data-token="--canvas">--canvas</code></div>
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--surface)"></div><strong>Surface</strong><code data-token="--surface">--surface</code></div>
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--ink)"></div><strong>Ink</strong><code data-token="--ink">--ink</code></div>
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--muted)"></div><strong>Muted</strong><code data-token="--muted">--muted</code></div>
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--line)"></div><strong>Line</strong><code data-token="--line">--line</code></div>
+        <div class="lab-swatch"><div class="lab-chip" style="--sample:var(--accent)"></div><strong>Accent</strong><code data-token="--accent">--accent</code></div>
+      </div>
+      <p class="lab-hint">切換右上角主題，色票與實際變數值同步更新。所有色彩取自共用 tokens.css。</p>
+    </section>
+    <section id="type" class="lab-section" aria-labelledby="type-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / FOUNDATIONS</p><h2 id="type-title">Typography<span>.</span></h2></div><p class="section-note">FLUID TYPE<br>EN / 繁體中文</p></div>
+      <div class="lab-type-display"><span class="lab-aa" aria-hidden="true">Aa<span>.</span></span><div><p class="eyebrow">DISPLAY / SANS SERIF</p><p class="lab-display">Form follows<br>function.</p><p class="muted">形式、機能與秩序。設計在細節中發生。</p></div></div>
+      <div class="lab-type-row"><span>H1 / DISPLAY</span><p class="lab-h1">Design with intention.</p></div>
+      <div class="lab-type-row"><span>H2 / SECTION</span><p class="lab-h2">Selected work.</p></div>
+      <div class="lab-type-row"><span>H3 / PROJECT</span><p class="lab-h3">Digital experience / 數位體驗</p></div>
+      <div class="lab-type-row"><span>BODY / 16px</span><p>Good design brings clarity to complexity.<br>好的設計，讓複雜的資訊變得清晰。</p></div>
+      <div class="lab-type-row"><span>MONO / LABEL</span><p class="eyebrow">ABCDEFGHIJKLMNOPQRSTUVWXYZ / 0123456789</p></div>
+      <p class="lab-hint">目前展示樣式與首頁比例相呼應，尚未將字級提升為全域 Typography Tokens。</p>
+    </section>
+    <section id="space" class="lab-section" aria-labelledby="space-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / FOUNDATIONS</p><h2 id="space-title">Space<span>.</span></h2></div><p class="section-note">8 PX BASE UNIT</p></div>
+      <div class="lab-space-list">
+        <div><code>--space-1</code><span class="lab-space-bar" style="--sample:var(--space-1)"></span><code data-token="--space-1">8px</code></div>
+        <div><code>--space-2</code><span class="lab-space-bar" style="--sample:var(--space-2)"></span><code data-token="--space-2">16px</code></div>
+        <div><code>--space-3</code><span class="lab-space-bar" style="--sample:var(--space-3)"></span><code data-token="--space-3">24px</code></div>
+        <div><code>--space-4</code><span class="lab-space-bar" style="--sample:var(--space-4)"></span><code data-token="--space-4">32px</code></div>
+        <div><code>--space-6</code><span class="lab-space-bar" style="--sample:var(--space-6)"></span><code data-token="--space-6">48px</code></div>
+        <div><code>--space-8</code><span class="lab-space-bar" style="--sample:var(--space-8)"></span><code data-token="--space-8">64px</code></div>
+        <div><code>--space-12</code><span class="lab-space-bar" style="--sample:var(--space-12)"></span><code data-token="--space-12">96px</code></div>
+        <div><code>--space-16</code><span class="lab-space-bar" style="--sample:var(--space-16)"></span><code data-token="--space-16">128px</code></div>
+      </div>
+    </section>
+    <section id="grid" class="lab-section" aria-labelledby="grid-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / FOUNDATIONS</p><h2 id="grid-title">Grid<span>.</span></h2></div><p class="section-note" id="grid-info">RESPONSIVE / 4 · 8 · 12</p></div>
+      <div class="project-grid lab-grid" aria-label="目前響應式欄位"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span></div>
+      <div class="lab-grid-meta"><span>Mobile / 4</span><span>Tablet / 8</span><span>Desktop / 12</span></div>
+      <p class="lab-hint">調整瀏覽器寬度，直接觀察共用 project-grid 的欄位變化。斷點為 600px 與 1024px。</p>
+    </section>
+    <section id="components" class="lab-section" aria-labelledby="components-title">
+      <div class="section-heading"><div><p class="eyebrow">05 / PATTERNS</p><h2 id="components-title">Components<span>.</span></h2></div><p class="section-note">INTERACTION STUDIES</p></div>
+      <div class="lab-controls"><button type="button" class="lab-button lab-primary" data-demo="Primary button 已觸發">Explore project ↗</button><button type="button" class="lab-button lab-secondary" data-demo="Secondary button 已觸發">View details →</button><button type="button" class="circle-link lab-round" data-demo="Icon button 已觸發" aria-label="測試圖示按鈕"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></button><button type="button" class="lab-button lab-secondary" disabled>Disabled</button></div>
+      <p id="button-result" class="lab-hint" role="status">按下任一可用按鈕，測試互動狀態。</p>
+      <div class="lab-filter" role="group" aria-label="篩選封面示意"><button type="button" data-filter="all" aria-pressed="true">All studies</button><button type="button" data-filter="web" aria-pressed="false">Web</button><button type="button" data-filter="ui" aria-pressed="false">Interface</button><button type="button" data-filter="creative" aria-pressed="false">Creative</button></div>
+      <p class="lab-hint" id="filter-result" role="status">3 件封面示意</p>
+      <div class="project-grid lab-projects">
+        <article class="project-card" data-category="web"><div class="project-cover sage" aria-hidden="true"><span class="cover-index">01 / WEB</span><div class="mock-browser"><div class="mock-bar">•••</div><div class="mock-web"><strong>Ideas<br>in motion.</strong><i></i></div></div><span class="cover-label">COVER STUDY</span></div><div class="project-caption"><div><h3>Commercial web design</h3><p>16:10 / Web study</p></div><span>01</span></div></article>
+        <article class="project-card" data-category="ui"><div class="project-cover sand" aria-hidden="true"><span class="cover-index">02 / UI</span><div class="phone-pair"><div class="mock-phone"><b>Good<br>design.</b><i></i></div><div class="mock-phone"><b>Make<br>it clear.</b><i></i></div></div><span class="cover-label">COVER STUDY</span></div><div class="project-caption"><div><h3>Interface design</h3><p>16:10 / UI study</p></div><span>02</span></div></article>
+        <article class="project-card" data-category="creative"><div class="project-cover ink" aria-hidden="true"><span class="cover-index">03 / LAB</span><div class="cover-orbit"><i></i><i></i><i></i><b>LAB.</b></div><span class="cover-label">COVER STUDY</span></div><div class="project-caption"><div><h3>Creative lab</h3><p>16:10 / Motion study</p></div><span>03</span></div></article>
+      </div>
+    </section>
+    <section id="motion" class="lab-section" aria-labelledby="motion-title">
+      <div class="section-heading"><div><p class="eyebrow">06 / PATTERNS</p><h2 id="motion-title">Motion<span>.</span></h2></div><p class="section-note">LESS, BUT BETTER</p></div>
+      <div class="lab-motion-grid"><div class="lab-motion-card"><div class="lab-motion-stage"><div class="lab-motion-dot" aria-hidden="true"></div></div><h3>Micro-interaction</h3><p class="muted">共用 --duration / --ease</p><button class="lab-button lab-secondary" data-motion="micro" type="button">Replay ↻</button></div><div class="lab-motion-card"><div class="lab-motion-stage"><span class="lab-motion-word" aria-hidden="true">Reveal.</span></div><h3>Editorial reveal</h3><p class="muted">600ms / CSS animation study</p><button class="lab-button lab-secondary" data-motion="reveal" type="button">Replay ↻</button></div></div>
+      <p class="lab-hint" id="motion-result" role="status">支援系統減少動態效果設定。此處尚未加入 GSAP。</p>
+    </section>
+  </main>
+  <footer class="container footer-inner"><span>LULUBEN / DESIGN SYSTEM 0.1</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

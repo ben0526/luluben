@@ -1,0 +1,72 @@
+/* Lab-only studies. Shared foundation files are not modified. */
+.lab-hero { padding-block: clamp(40px,7vw,96px) var(--space-6); }
+.lab-hero h1 { font-size: clamp(46px,10vw,140px); letter-spacing: -.08em; line-height: .88; font-weight: 800; margin-block: var(--space-3); }
+.lab-hero h1 span,.lab-aa span { color: var(--muted); }
+.lab-intro { display:flex; justify-content:space-between; align-items:end; gap:var(--space-2); flex-wrap:wrap; }
+.lab-intro p { font-size:clamp(16px,2vw,24px); }
+.lab-intro p span { font-size:.8em; }
+.lab-version,.lab-jump,.lab-hint,.lab-grid-meta,.lab-type-row > span { font:500 .75rem/1.6 var(--font-mono); }
+.lab-version,.lab-hint,.lab-grid-meta,.lab-type-row > span { color:var(--muted); }
+.lab-jump { display:flex; flex-wrap:wrap; gap:var(--space-1) var(--space-3); border-top:1px solid var(--line); margin-top:var(--space-4); padding-top:var(--space-2); }
+.lab-jump a { padding-block:6px; text-underline-offset:4px; }
+.lab-jump a:hover { text-decoration:underline; }
+.lab-section { border-top:1px solid var(--ink); padding-top:var(--space-3); margin-bottom:var(--section-space); }
+.lab-hint { margin-top:var(--space-2); overflow-wrap:anywhere; }
+.lab-swatches { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space-3) var(--grid-gap); }
+.lab-swatch { min-width:0; display:grid; gap:4px; }
+.lab-chip { background:var(--sample); border:1px solid var(--line); border-radius:var(--radius); aspect-ratio:1.6; }
+.lab-swatch code { font-size:.72rem; color:var(--muted); overflow-wrap:anywhere; }
+.lab-type-display { display:grid; gap:var(--space-3); align-items:center; grid-template-columns:minmax(0,1fr); padding:var(--space-3); background:var(--surface); border-radius:var(--radius); }
+.lab-aa { font-size:clamp(90px,19vw,260px); font-weight:800; letter-spacing:-.09em; line-height:.9; }
+.lab-display { font-size:clamp(30px,5.5vw,76px); font-weight:800; letter-spacing:-.075em; line-height:.93; margin-block:var(--space-2); }
+.lab-type-row { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--space-1); align-items:baseline; border-bottom:1px solid var(--line); padding-block:var(--space-3); overflow-wrap:anywhere; }
+.lab-h1 { font-size:clamp(36px,6.5vw,92px); font-weight:800; line-height:.95; letter-spacing:-.075em; }
+.lab-h2 { font-size:clamp(32px,5vw,64px); font-weight:700; line-height:1.05; letter-spacing:-.065em; }
+.lab-h3 { font-size:clamp(19px,2.1vw,29px); font-weight:600; letter-spacing:-.035em; line-height:1.2; }
+.lab-space-list { display:grid; gap:var(--space-2); }
+.lab-space-list > div { display:grid; grid-template-columns:90px minmax(0,1fr) 48px; gap:8px; align-items:center; }
+.lab-space-list code { font-size:.72rem; color:var(--muted); }
+.lab-space-bar { display:block; height:12px; width:var(--sample); max-width:100%; background:var(--accent); border:1px solid var(--focus); border-radius:2px; }
+.lab-grid { row-gap:var(--space-1); }
+.lab-grid > span { display:grid; place-items:center; min-width:0; min-height:clamp(72px,12vw,160px); background:var(--surface); border:1px solid var(--line); color:var(--muted); font:500 .65rem var(--font-mono); }
+.lab-grid > span:nth-child(n+5) { display:none; }
+.lab-grid-meta { display:flex; justify-content:space-between; gap:var(--space-1); flex-wrap:wrap; margin-top:var(--space-2); }
+.lab-controls,.lab-filter { display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-2); }
+.lab-button,.lab-filter button { border:1px solid var(--ink); border-radius:100px; min-height:44px; padding:10px 18px; font-size:.875rem; font-weight:600; transition:background-color var(--duration) var(--ease),color var(--duration) var(--ease),transform var(--duration) var(--ease); }
+.lab-primary { color:var(--canvas); background:var(--ink); }
+.lab-secondary,.lab-filter button { background:transparent; color:var(--ink); }
+.lab-round { border:0; width:56px; }
+.lab-button:disabled { cursor:not-allowed; opacity:.5; }
+.lab-filter { margin-top:var(--space-4); gap:var(--space-1); }
+.lab-filter button { border-color:var(--line); }
+.lab-filter button[aria-pressed="true"] { background:var(--ink); color:var(--canvas); border-color:var(--ink); }
+.lab-projects { margin-top:var(--space-3); }
+.lab-motion-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--grid-gap); }
+.lab-motion-card { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:var(--space-2); display:grid; gap:var(--space-1); justify-items:start; }
+.lab-motion-stage { width:100%; min-height:160px; background:var(--surface); display:grid; place-items:center; border-radius:var(--radius); overflow:hidden; }
+.lab-motion-dot { width:54px; aspect-ratio:1; border-radius:50%; background:var(--accent); }
+.lab-motion-word { font-size:clamp(36px,6vw,72px); font-weight:800; letter-spacing:-.07em; line-height:1; }
+.lab-motion-card h3 { margin-top:var(--space-1); }
+.lab-motion-card button { margin-top:var(--space-1); }
+@keyframes lab-micro { 0%,100% { transform:translateX(0); } 50% { transform:translateX(36px) scale(1.1); } }
+@keyframes lab-reveal { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:translateY(0); } }
+.lab-motion-dot.is-playing { animation:lab-micro var(--duration) var(--ease); }
+.lab-motion-word.is-playing { animation:lab-reveal 600ms var(--ease) both; }
+@media (hover:hover) and (pointer:fine) {
+  .lab-primary:hover,.lab-secondary:not(:disabled):hover { background:var(--accent); color:var(--accent-ink); border-color:var(--focus); }
+  .lab-filter button:not([aria-pressed="true"]):hover { border-color:var(--ink); }
+}
+@media (min-width:600px) {
+  .lab-swatches { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .lab-type-display { grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); }
+  .lab-type-row { grid-template-columns:minmax(110px,1fr) minmax(0,4fr); }
+  .lab-grid > span:nth-child(-n+8) { display:grid; }
+  .lab-motion-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:1024px) {
+  .lab-swatches { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .lab-grid > span:nth-child(n) { display:grid; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .lab-motion-dot.is-playing,.lab-motion-word.is-playing { animation:none; }
+}
