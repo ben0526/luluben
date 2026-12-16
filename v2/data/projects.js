@@ -7,7 +7,7 @@ export const categories = [
   { id: 'creative', label: 'Creative' }
 ];
 
-export const projects = [
+const studies = [
   {
     id: 'commercial-web', category: 'web', label: 'WEB',
     title: 'Commercial web design', description: '商業網頁 · 近期作品預留',
@@ -16,9 +16,9 @@ export const projects = [
   },
   {
     id: 'interface-design', category: 'ui', label: 'UI',
-    title: 'Interface design', description: 'UI / UX · 互動原型預留',
+    title: 'Interface design', description: 'UI / UX · Fieldnotes 互動原型研究',
     cover: { type: 'phones', tone: 'sand' },
-    detail: { summary: "介面設計與手機畫面展示的版型研究，未來可加入 Figma 原型與操作流程。", tags: ["Interface design", "UI / UX", "Prototype"] }
+    detail: { summary: "以原創 Fieldnotes 示意 App 測試探索、詳情及儲存確認三個畫面的操作流程。這是播放器研究，並非正式產品或既有 Figma 作品。", tags: ["Interface design", "UI / UX", "Prototype"], prototype: "fieldnotes" }
   },
   {
     id: 'digital-experience', category: 'digital', label: 'DIGITAL',
@@ -34,3 +34,17 @@ export const projects = [
   }
 ];
 /* Future real work: cover: { type: 'image', src: 'media/cover.webp', alt: '...' }, href: 'pages/project.html'. Paths are relative to v2/. */
+
+// Opt-in only, and only on the loopback interface. The local registry is never required for publication.
+export const localPreview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname) && new URLSearchParams(location.search).get('preview') === 'local';
+let entries = studies;
+if (localPreview) {
+  try {
+    const { localProjects } = await import('../local-preview/projects.js');
+    if (!Array.isArray(localProjects)) throw new Error('Invalid local registry');
+    entries = [...localProjects, ...studies.filter(p => !localProjects.some(local => local.replaces === p.id))];
+  } catch (error) {
+    console.warn('Local preview registry unavailable; using layout studies.', error);
+  }
+}
+export const projects = entries;

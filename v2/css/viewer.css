@@ -21,3 +21,14 @@
 .viewer-device iframe { width:100%; height:clamp(420px,65vh,760px); display:block; border:0; background:white; }
 .viewer-note { margin-top:var(--space-2); font-size:.8rem; }.viewer-empty{padding:var(--space-4); background:var(--surface); border:1px solid var(--line); color:var(--muted);}
 .viewer-next #project-next { font-size:clamp(22px,4vw,48px); font-weight:700; letter-spacing:-.04em; overflow-wrap:anywhere; }.viewer-next a:hover {text-decoration:underline;}
+
+/* Keep original artwork visible in the wide detail viewer. */
+.viewer-cover .local-project-cover { background: #563779; }
+.viewer-cover .local-project-cover .project-image { object-fit: contain; }
+
+/* Allow narrow project headings and controls to wrap without clipping. */
+.viewer-overview { grid-template-columns: minmax(0,1fr); }
+@media(min-width:768px){.viewer-overview{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.viewer-section h2 { overflow-wrap:anywhere; }
+.viewer-overview > div,.viewer-heading > *, .viewer-next > * { min-width:0; }
+@media(max-width:420px){.viewer-page .header-inner{flex-wrap:wrap;gap:12px}.viewer-page .site-nav{gap:12px;flex-wrap:wrap}.viewer-page .theme-toggle{flex:none}}

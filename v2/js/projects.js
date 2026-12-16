@@ -1,4 +1,4 @@
-import { categories, projects } from '../data/projects.js';
+import { categories, projects, localPreview } from '../data/projects.js';
 
 const base = new URL('../', import.meta.url);
 const art = {
@@ -26,10 +26,11 @@ export function createCard(project, index) {
   const card = element('article', 'project-card');
   card.dataset.category = project.category;
   card.dataset.projectId = project.id;
-  const target = localUrl(project.href || `pages/project.html?id=${encodeURIComponent(project.id)}`);
+  const target = localUrl(project.href || `pages/project.html?id=${encodeURIComponent(project.id)}${localPreview ? "&preview=local" : ""}`);
   const content = target ? element('a', 'project-link') : card;
   if (target) { content.href = target; card.append(content); }
   const cover = element('div', 'project-cover');
+  if (project.localOnly) cover.classList.add('local-project-cover');
   const tone = project.cover.tone;
   if (tones.has(tone)) cover.classList.add(tone);
   const image = project.cover.type === 'image' && localUrl(project.cover.src);
@@ -79,7 +80,11 @@ function mount(section) {
       card.hidden = id !== 'all' && card.dataset.category !== id;
       if (!card.hidden) count++;
     });
-    status.textContent = `${count} / ${projects.length} 件作品示意`;
+    status.textContent = `${count} / ${projects.length} ${localPreview ? "件作品與版型研究" : "件作品示意"}`;
+  }
+  if (localPreview && section.id === 'work') {
+    const note = section.querySelector('.section-note');
+    if (note) note.textContent = 'LOCAL PREVIEW / 本機作品與版型研究';
   }
   grid.replaceChildren(...cards);
   filter.replaceChildren(...buttons);

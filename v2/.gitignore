@@ -1,0 +1,6 @@
+# Local-only portfolio work — do not publish before rights are confirmed.
+/local-preview/
+/demos/accounting-2026/
+/demos/accounting-2026-original/
+# Convention for future unapproved demo folders.
+/demos/local-*/
