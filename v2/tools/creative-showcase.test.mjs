@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateGallery,creativeProjects} from '../data/creative-showcase.mjs';
+const base='http://localhost:5500/v2/js/creative-showcase.js';
+const good=()=>({id:'biketrail',screens:[{file:'ride.webp',title:'Ride',alt:'Ride screen',width:390,height:844}]});
+const check=(v,id='biketrail')=>validateGallery(v,id,base);
+test('one real project entry',()=>assert.equal(creativeProjects[0].id,'biketrail'));
+test('valid local image',()=>assert.equal(check(good())[0].image,'http://localhost:5500/v2/local-preview/creative-showcase/biketrail/ride.webp'));
+for(const file of ['../ride.webp','https://example.com/ride.webp','/ride.webp','ride.svg','ride.webp?foo','%2e%2e.webp'])test('reject '+file,()=>{const v=good();v.screens[0].file=file;assert.throws(()=>check(v));});
+test('reject duplicate',()=>{const v=good();v.screens.push({...v.screens[0],file:'RIDE.webp'});assert.throws(()=>check(v));});
+test('reject wrong id',()=>assert.throws(()=>check(good(),'other')));
+test('reject invalid dimensions',()=>{const v=good();v.screens[0].width=0;assert.throws(()=>check(v));});
+test('reject empty alt',()=>{const v=good();v.screens[0].alt=' ';assert.throws(()=>check(v));});
+test('reject empty gallery',()=>assert.throws(()=>check({id:'biketrail',screens:[]})));

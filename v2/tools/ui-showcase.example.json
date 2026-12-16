@@ -1,0 +1,11 @@
+{
+  "id": "personal-trainer",
+  "summary": "請填寫實際作品的設計理念與背景。",
+  "start": "home",
+  "screens": [
+    {"id":"home","title":"Home","description":"請填寫實際畫面說明。","alt":"請填寫畫面替代文字。","file":"home.webp","width":390,"height":844,"hotspots":[]}
+  ],
+  "palette": [],
+  "typography": [],
+  "story": []
+}

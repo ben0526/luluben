@@ -31,6 +31,22 @@ if (!project) {
   $('project-next').textContent = `${next.title} ↗`;
   $('project-next').href = `?id=${encodeURIComponent(next.id)}${localPreview ? '&preview=local' : ''}`;
   $('project-detail').hidden = false;
+  if (id === 'interface-design') {
+    const link = document.createElement('a');
+    link.className = 'viewer-back';
+    link.href = `ui-showcase.html${localPreview ? '?preview=local' : ''}`;
+    link.textContent = 'Explore interface showcase ↗';
+    const row = document.createElement('p'); row.className = 'viewer-note'; row.append(link);
+    $('preview-section').before(row);
+  }
+  if (id === 'creative-lab') {
+    const link = document.createElement('a');
+    link.className = 'viewer-back';
+    link.href = `creative-showcase.html${localPreview ? '?preview=local' : ''}`;
+    link.textContent = 'Explore creative development ↗';
+    const row = document.createElement('p'); row.className = 'viewer-note'; row.append(link);
+    $('preview-section').before(row);
+  }
   $('viewer-message').hidden = true;
   const narrative = project.detail?.caseStudy || (Object.hasOwn(caseStudies, id) ? caseStudies[id] : null);
   if (mountCaseStudy($('case-study'), narrative)) $('preview-kicker').textContent = '03 / EXPERIENCE';

@@ -1,0 +1,4 @@
+{
+  "id": "biketrail",
+  "screens": [{"file":"ride-screen.webp","title":"Ride screen","alt":"騎乘操作介面","width":390,"height":844}]
+}

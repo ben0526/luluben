@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {uiProjects,validateManifest} from '../data/ui-showcase.mjs';
+const id='personal-trainer',base='http://localhost:5500/v2/js/ui-showcase.js';
+const fixture=()=>({id,summary:'test',start:'home',screens:[{id:'home',title:'Home',alt:'Home image',description:'Home screen',width:390,height:844,file:'home.webp',hotspots:[]}]});
+test('four unique draft entries',()=>assert.equal(new Set(uiProjects.map(p=>p.id)).size,4));
+test('local screen path',()=>assert.equal(validateManifest(fixture(),id,base).prototype.screens[0].image,'http://localhost:5500/v2/local-preview/ui-showcase/personal-trainer/home.webp'));
+for(const [name,mutate] of [['traversal',f=>f.screens[0].file='../x.png'],['external image',f=>f.screens[0].file='https://x.test/a.png'],['SVG',f=>f.screens[0].file='x.svg'],['wrong id',f=>f.id='grocery'],['duplicate screen',f=>f.screens.push({...f.screens[0]})],['invalid dimensions',f=>f.screens[0].width=0],['unknown target',f=>f.screens[0].hotspots=[{label:'go',to:'x',x:0,y:0,w:.5,h:.5}]],['out of bounds',f=>f.screens[0].hotspots=[{label:'go',to:'home',x:.9,y:0,w:.5,h:.5}]],['invalid palette',f=>f.palette=[{name:'x',hex:'url(x)'}]]])test(name,()=>{const f=fixture();mutate(f);assert.throws(()=>validateManifest(f,id,base));});

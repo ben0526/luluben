@@ -1,13 +1,8 @@
 import { categories, projects, localPreview } from '../data/projects.js';
 
+import { createCover } from './project-cover.js';
+
 const base = new URL('../', import.meta.url);
-const art = {
-  browser: '<div class="mock-browser"><div class="mock-bar">•••</div><div class="mock-web"><strong>Ideas<br>in motion.</strong><i></i></div></div>',
-  phones: '<div class="phone-pair"><div class="mock-phone"><b>Good<br>design.</b><i></i></div><div class="mock-phone"><b>Make<br>it clear.</b><i></i></div></div>',
-  type: '<div class="cover-type">Form<span>&amp;</span><br>function<span>.</span></div>',
-  orbit: '<div class="cover-orbit"><i></i><i></i><i></i><b>LAB.</b></div>'
-};
-const tones = new Set(['sage', 'sand', 'blue', 'ink']);
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -29,30 +24,7 @@ export function createCard(project, index) {
   const target = localUrl(project.href || `pages/project.html?id=${encodeURIComponent(project.id)}${localPreview ? "&preview=local" : ""}`);
   const content = target ? element('a', 'project-link') : card;
   if (target) { content.href = target; card.append(content); }
-  const cover = element('div', 'project-cover');
-  if (project.localOnly) cover.classList.add('local-project-cover');
-  const tone = project.cover.tone;
-  if (tones.has(tone)) cover.classList.add(tone);
-  const image = project.cover.type === 'image' && localUrl(project.cover.src);
-  if (image) {
-    const img = element('img', 'project-image');
-    img.src = image;
-    img.alt = project.cover.alt || '';
-    img.loading = index > 1 ? 'lazy' : 'eager';
-    img.decoding = 'async';
-    cover.append(img);
-    img.addEventListener('error', () => {
-      img.remove();
-      cover.append(element('span', 'project-image-fallback', 'Image unavailable'));
-    }, { once: true });
-  } else {
-    cover.setAttribute('aria-hidden', 'true');
-    cover.append(element('span', 'cover-index', `${number} / ${project.label}`));
-    // Only fixed, developer-authored illustration templates use HTML. Data uses textContent.
-    const illustration = document.createElement('template');
-    illustration.innerHTML = Object.hasOwn(art, project.cover.type) ? art[project.cover.type] : '';
-    cover.append(illustration.content.cloneNode(true), element('span', 'cover-label', 'COVER STUDY'));
-  }
+  const cover = createCover(project, index, localPreview);
   const caption = element('div', 'project-caption');
   const text = element('div');
   text.append(element('h3', '', project.title), element('p', '', project.description));

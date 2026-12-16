@@ -54,3 +54,15 @@
   .project-filter button:hover { border-color:var(--ink); }
   .project-link:hover .project-caption h3 { text-decoration:underline; text-underline-offset:4px; }
 }
+
+/* Project Cover System 1.0 — shared by Home, Viewer and Lab. */
+.project-cover[data-cover-image] .project-image { object-fit: var(--cover-fit, cover); object-position: var(--cover-focus, 50% 50%); }
+.viewer-cover .project-cover[data-cover-image] .project-image { object-fit: var(--cover-detail-fit, cover); object-position: var(--cover-detail-focus, 50% 50%); }
+.project-cover[data-cover-state="fallback"] .cover-label { font-weight: 700; }
+@media (hover:hover) and (pointer:fine) {
+  .project-link:hover .project-cover[data-cover-image] .project-image { scale: 1; }
+  .project-link:hover .project-cover[data-cover-image][data-cover-fit="cover"][data-cover-state="ready"] .project-image { scale: 1.025; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .project-link:hover .project-cover[data-cover-image] .project-image { scale: 1; }
+}

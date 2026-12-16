@@ -1,0 +1,66 @@
+/* Homepage art direction 1.0 — intentionally scoped to home. */
+.home-page {
+  --home-gutter: clamp(20px, 4.4vw, 72px);
+  --home-display: clamp(42px, 11.7vw, 78px);
+  --home-heading: clamp(38px, 5.4vw, 78px);
+  --home-space: clamp(64px, 8vw, 112px);
+}
+.home-page .container { width: min(calc(100% - 2 * var(--home-gutter)), var(--container-max)); }
+.home-page .header-inner { min-height: 76px; }
+.home-page .wordmark { font-size: clamp(28px, 3vw, 40px); }
+.home-page .site-nav a { padding-block: 8px; }
+.home-page .hero { padding-block: clamp(26px, 3.5vw, 48px) clamp(32px, 4vw, 56px); }
+.home-page .hero-composition { display: grid; gap: clamp(22px, 3vw, 42px); margin-top: clamp(24px, 3vw, 42px); }
+.home-page .hero h1 { font-size: var(--home-display); line-height: .94; letter-spacing: -.078em; margin: 0; }
+.home-page .hero h1 .hero-line { display: block; }
+.home-page .hero-bottom { align-items: end; }
+.home-page .hero-intro { min-width: 0; }
+.home-page .hero-bottom .hero-index { font: 500 .68rem/1.5 var(--font-mono); color: var(--muted); letter-spacing: .05em; margin-bottom: 12px; }
+.home-page .hero-bottom p:not(.hero-index) { font-size: clamp(15px, 1.5vw, 20px); line-height: 1.45; }
+.home-page .hero-bottom p span { display: inline-block; margin-top: 10px; font-size: .84em; line-height: 1.65; }
+.home-page .circle-link { width: clamp(52px, 5.4vw, 76px); }
+.home-page .work-section { padding-top: 20px; }
+.home-page .section-heading { margin-bottom: 20px; }
+.home-page :is(.section-heading h2,.lab-entry h2) { font-size: var(--home-heading); letter-spacing: -.065em; }
+.home-page .section-note { max-width: 28ch; overflow-wrap: anywhere; }
+.home-page .project-toolbar { border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: clamp(16px, 2vw, 28px); }
+.home-page .project-filter { gap: 6px; }
+.home-page .project-filter button { font-size: .84rem; min-height: 44px; padding-inline: 18px; }
+.home-page .project-grid { column-gap: clamp(20px, 3vw, 44px); row-gap: clamp(36px, 5vw, 68px); }
+.home-page .project-cover { border-radius: 2px; }
+.home-page .project-caption { padding-top: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.home-page .project-caption h3 { font-size: clamp(20px, 2.2vw, 31px); line-height: 1.16; }
+.home-page .project-caption > span { flex: none; color: var(--ink); padding-top: 4px; }
+.home-page .info-section { margin-top: var(--home-space); padding-block: 24px var(--home-space); }
+.home-page .info-grid { margin-top: clamp(24px, 4vw, 56px); }
+.home-page .info-grid h2 { font-size: clamp(52px, 8vw, 116px); }
+.home-page .info-copy { max-width: 48ch; }
+.home-page .lab-entry { padding-block: 24px var(--home-space); }
+.home-page .lab-links a { min-height: 84px; }
+.home-page .home-footer { border-top: 1px solid var(--ink); }
+.home-page .home-footer-main { display: grid; gap: 24px; align-items: end; padding-block: 28px clamp(40px, 6vw, 88px); }
+.home-page .home-footer h2 { font-size: clamp(34px, 5.5vw, 80px); letter-spacing: -.065em; line-height: 1.02; margin-top: 14px; }
+.home-page .home-footer h2 span { color: var(--muted); }
+.home-page .home-footer-cta { display: inline-flex; justify-content: space-between; align-items: center; gap: 32px; background: var(--accent); color: var(--accent-ink); border-radius: 100px; padding: 14px 22px; min-height: 52px; width: fit-content; font-weight: 700; }
+.home-page .home-footer-cta span { font-size: 1.35rem; line-height: 1; }
+@media (min-width: 600px) {
+  .home-page { --home-display: clamp(78px, 11.6vw, 132px); }
+  .home-page .home-footer-main { grid-template-columns: minmax(0,1fr) auto; }
+}
+@media (min-width: 1024px) {
+  .home-page { --home-display: clamp(90px, 9.25vw, 146px); }
+  .home-page .hero-composition { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); align-items: end; gap: clamp(24px, 3.5vw, 50px); }
+  .home-page .hero-bottom { display: grid; justify-items: start; gap: clamp(20px, 2vw, 32px); padding-bottom: 4px; }
+  .home-page .hero-intro { max-width: 30ch; }
+  .home-page .info-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); }
+  .home-page .lab-entry { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); }
+}
+@media (max-width: 599px) {
+  .home-page .header-inner { min-height: 68px; }
+  .home-page .section-heading { gap: 8px; }
+  .home-page .project-filter button { padding-inline: 13px; }
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .home-page .home-footer-cta span { transition: transform var(--duration) var(--ease); }
+  .home-page .home-footer-cta:hover span { transform: translate(3px,-3px); }
+}
